@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -49,20 +49,150 @@
     </nav>
 
     <main>
-        <header id="home">
-            <div class="container pt-5">
-                 <div class="row align-items-end">
-                    <div class="col-lg-7 mb-5 pb-lg-5">
-                        <p id="greeting" class="label">
-                            Welcome to my portfolio
-                        </p>
-                        <h1 class="mb-4">I am cody, i build games, apps, and sites that fix<span class="h1">real problems</span></h1>
-                        
-                        <!---Line no.67 in the teachers code--->
-                    </div>
-                 </div>
+      <header id="home">
+        <div class="container pt-5">
+          <div class="row align-items-end">
+            <div class="col-lg-7 mb-5 pb-lg-5">
+              <p id="greeting" class="label">Welcome to my portfolio</p>
+              <h1 class="mb-4">
+                I am cody, I build games, apps, and sites that fix<span
+                  class="h1"
+                  >real problems</span
+                >
+              </h1>
+              <p class="lead mb-4">
+                Student Developer in class 8, I started with Scratch Blocks and
+                now writing Java-Script, right now i am building a recipe page.
+              </p>
+              <a href="#projects" class="btn btn-primary mr-2 mb-2"
+                >See My Work</a
+              >
+              <a href="#contact" class="btn btn-outline-primary mb-2"
+                >Say Hello!</a
+              >
             </div>
-        </header>
+            <div class="col-lg-5">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThZchajE-nYYJGDQdBymKl1w9MfdrAa1CHj4rL7nZVuw&s=10"
+                alt="Illustration of a curly-haired boy with spectacles infront of a purple shape, said Cody"
+                class="image-fluid"
+              />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!--about-->
+      <section id="about" class="py-5">
+        <div class="container">
+          <div class="row rule pt-4">
+            <div class="col-md-3 mb-3"><p class="label">About</p></div>
+            <div class="col-md-9">
+              <p class="big">
+                I like small annyoing problems into joyful Games, working apps,
+                and best websites. I started with Scratch, moved to Mit app
+                Inventer, then HTML and CSS, and now I am Learning Java-Script
+                to make pages react.
+              </p>
+              <p class="mt-4">
+                <span class="label">Fun-Fact</span><br />
+                I am colour blind and I always check my colours twice, My hair
+                is messy because i never learnt how to comb my hair.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey" class="py-5">
+        <div class="container">
+          <div class="row rule pt-4">
+            <div class="col-md-4 mb-3">
+              <p class="label">Journey</p>
+              <div class="col-md-9">
+                <h2 class="mb-4">How I got here</h2>
+                <ol class="timeline list-unstyled">
+                  <p class="label-mb-1">Step-1</p>
+                  <h5>Scratch</h5>
+                  <p>Snapped blocks to make my own block-based game.</p>
+                  <p class="label-mb-1">Step-2</p>
+                  <h5>MIT App Inventer</h5>
+                  <p>
+                    Same Like scratch, but there we built games for big screens,
+                    but in this we built apps for all screens.
+                  </p>
+                  <p class="label-mb-1">Step-3</p>
+                  <h5>HTML</h5>
+                  <p>
+                    This are our first step to write our code instead of
+                    snapping blocks. And this gave structure to our Projects and
+                    Websites.
+                  </p>
+                  <p class="label-mb-1">Step-4</p>
+                  <h5>CSS</h5>
+                  <p>
+                    This step gave beautiful looks to our Projects and Websites.
+                  </p>
+                  <p class="label-mb-1">Step-5</p>
+                  <h5>Java-Script</h5>
+                  <p>This step gave life to our Projects and Websites.</p>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="py-5">
+        <div class="container">
+          <div class="row rule pt-4">
+            <div class="col-md-3 mb-3">
+              <p class="label">Projects</p>
+              <div class="col-md-9">
+                <h2 class="mb-4">Things that I have built</h2>
+                <div id="filters" class="mb-4">
+                  <button class="active" onclick="filterProjects('all', this)">
+                    ALL
+                  </button>
+                  <button
+                    class="active"
+                    onclick="filterProjects('scratch', this)"
+                  >
+                    SCRATCH
+                  </button>
+                  <button
+                    class="active"
+                    onclick="filterProjects('appinventer', this)"
+                  >
+                    MIT App Inventer
+                  </button>
+                  <button class="active" onclick="filterProjects('all', this)">
+                    ALL
+                  </button>
+                </div>
+                <div id="grid" class="row filter-all">
+                  <div class="col-md-6 mb-5 project scratch">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxAXct8pIY1yGd9v84Uc7gpUp13_l_jHfW_neH0dEjeA&s=10"
+                      alt="Pacman game in SCRATCH"
+                      class="image-fluid mb-3"
+                      loading="lazy"
+                    />
+                    <p class="label mb-1">Game &middot; Scratch</p>
+                    <h5>Pacman</h5>
+                    <p>
+                      Problem: I always Dreamed to play a multiplayer game with
+                      my friends, the game is played with three ghosts. <br />
+                      Result: My whole class plays it now!
+                    </p>
+                    <!--Line no.!95 done in teacher's code-->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
