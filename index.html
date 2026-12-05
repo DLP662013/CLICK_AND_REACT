@@ -185,7 +185,87 @@
                       my friends, the game is played with three ghosts. <br />
                       Result: My whole class plays it now!
                     </p>
-                    <!--Line no.!95 done in teacher's code-->
+                    <button
+                      class="link"
+                      onclick="showDetails(this)"
+                      data-toggle="modal"
+                      data-target="#modal"
+                      data-desc="Made in Scratch, arrow keys move pacman"
+                    >
+                      Read-More
+                    </button>
+                  </div>
+                  <div class="col-md-6 mb-5 project appinventer">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyDTeENfVq8sNT74_i_PKDEITPJqEUWD6yrjwWrnMew&s=10"
+                      alt="Healthy choice app in Inventer: A log-in screen that checks name & password"
+                      class="img-fluid mb-3"
+                      loading="lazy"
+                    />
+                    <p class="label mb-1">App &middot; MIT App Inventer</p>
+                    <h5>Healthy Choice App</h5>
+                    <p>
+                      Problems: I wanted to create an app that shows Healthy
+                      diet Everyday
+                    </p>
+
+                    <button
+                      class="link-button"
+                      onclick="showDetails(this)"
+                      data-toggle="modal"
+                      data-target="#modal"
+                      data-desc="Made in MIT App Inventer, Tiny-DB stores our names and passwords and checks it wheather it is right or wrong and then only allows us to log-in, like a security gaurd."
+                    >
+                      Read-More
+                    </button>
+                  </div>
+                  <div class="col-md-6 mb-5 project web">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgQv_GFgrTEoGWJKukO1B0g23t8Rq7fc5palzAifs8NQ&s=10"
+                      alt="My Animal Safari Page: a navbar that lets you easily find or go into that side with forests, snow an Deserts."
+                      loading="lazy"
+                      class="img-fluid mb-3"
+                    />
+                    <p class="label mb-1">Page &middot; HTML, CSS, BOOKSTRAP</p>
+                    <h5>My Animal Safari</h5>
+                    <p>
+                      Problem: I wanted an app which lets me know about the
+                      situations and conditions about the animals.
+                    </p>
+                    <button
+                      class="link-button"
+                      onclick="showDetails(this)"
+                      data-toggle="modal"
+                      data-target="#modal"
+                      data-desc="Made in Visual-Code with HTML and CSS along with BOOKSTRAP."
+                    >
+                      Read-More
+                    </button>
+                  </div>
+                  <div class="col-md-6 mb-5 project web">
+                    <img
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZX7iU05ZSs3d9UTQF4wbuR2_qh7rdbab4mBakrL8tvA&s=10"
+                      alt="My to-do-list"
+                      loading="lazy"
+                      class="img-fluid mb-3"
+                    />
+                    <p class="label mb-1">
+                      APP &middot; HTML, CSS, Java-Script, BOOKSTRAP
+                    </p>
+                    <h5>TO-DO-LIST</h5>
+                    <p>
+                      Problem: I wanted my own to-do-list app that remembers my
+                      all tasks Everyday.
+                    </p>
+                    <button
+                      class="link-button"
+                      onclick="showDetails(this)"
+                      data-toggle="modal"
+                      data-target="#modal"
+                      data-desc="Made in Visual-Code with HTML, CSS, Java-Script & BOOKSTRAP."
+                    >
+                      Read-More
+                    </button>
                   </div>
                 </div>
               </div>
@@ -194,6 +274,40 @@
         </div>
       </section>
     </main>
+
+    <!--Footer-->
+    <footer class="py-4 text-center">
+      &copy;<span id="year"></span>Cody built with HTML, CSS, Java-Script and
+      BOOKSTRAP
+    </footer>
+    <div
+      class="modal-fade"
+      id="modal"
+      tabindex="-1"
+      role="dialog"
+      area-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dailog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalTitle"></h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <img alt="" id="modalImg" class="img-fluid mb-3">
+            <p id="modalDesc" class="mb-0"></p>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
     <script
